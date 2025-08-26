@@ -1,0 +1,55 @@
+Q.1. Using command line interface, create the structure-
+
+ Desktop —> NIMS —>CSE (Data.sh) —> G2 (Data.txt)
+
+Solution : 
+
+-pwd
+-cd desktop
+-mkdir NIMS
+-ls (Desktop/NIMS)
+-cd NIMS
+-mkdir CSE
+-touch data.sh
+-mkdir G2
+-ls (Desktop/NIMS/CSE)
+-cd G2
+-touch data.txt
+
+Q.2. Create concordinator of your data in the file data.txt and append the data by ping of the port used by HTTP (Hper text transfer protocol).
+ 
+Solution: 
+
+-echo Nature, in its broadest sense, refers to the physical world, encompassing everything from landscapes, plants, and animals to the elements and phenomena that occur independently of human activity, such as weather patterns and geological features. It is a concept that is familiar to everyone, though it can be defined in various ways.>data.txt
+
+-cat data.txt
+
+-echo The beauty of nature, with its diverse landscapes, vibrant flora, and fascinating fauna, has long served as a source of inspiration for art, music, and literature. Spending time in nature can provide a sense of connection, peace, and vitality, fostering a deeper appreciation for the interconnectedness of all living things.
+However, human activities are increasingly impacting nature, leading to concerns about pollution, deforestation, habitat loss, and climate change. These negative impacts not only threaten biodiversity but also have serious consequences for human health and well-being.>>data.txt
+
+-cat data.txt
+-ping YouTube.com
+
+Q.3. Explain the header and footer by the words head and tail.
+
+Solution:
+
+-head data.txt
+-tail data.txt
+
+Q.4.  Sudo manipulation of a Kernel.
+ 
+Solution:
+
+- Sudo cp ls rishhh
+- Sudo rm ls
+
+Q.5. Pemissions 
+
+solution:
+
+- cd
+- touch data.sh
+- vim data.sh {i --> echo Hello world --> esc --> :wq }
+-chmod +x data.sh
+-sh data.sh
